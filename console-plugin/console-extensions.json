@@ -1,0 +1,34 @@
+[
+  {
+    "type": "console.navigation/href",
+    "properties": {
+      "id": "vpc-file-pools",
+      "name": "IBM VPC File Pools",
+      "href": "/vpc-file-pools",
+      "perspective": "admin",
+      "section": "storage",
+      "insertAfter": "persistentvolumes"
+    }
+  },
+  {
+    "type": "console.navigation/href",
+    "properties": {
+      "id": "vpc-file-pools-virt-perspective",
+      "name": "IBM VPC File Pools",
+      "href": "/vpc-file-pools",
+      "perspective": "virtualization-perspective",
+      "section": "storage-virt-perspective",
+      "insertAfter": "persistentvolumes-virt-perspective"
+    }
+  },
+  {
+    "type": "console.page/route",
+    "properties": {
+      "exact": false,
+      "path": "/vpc-file-pools",
+      "component": {
+        "$codeRef": "VPCFilePoolsPage"
+      }
+    }
+  }
+]

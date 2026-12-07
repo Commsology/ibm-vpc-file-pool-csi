@@ -1,0 +1,53 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test output
+*.out
+cover.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MkDocs build output
+site/
+
+# Console plugin build artifacts
+console-plugin/node_modules/
+console-plugin/dist/
+console-plugin/coverage/
+
+# Diagnostics
+must-gather.local.*/
+
+# Playwright E2E test artifacts
+console-plugin/storageState.json
+console-plugin/integration-tests/storageState.json
+console-plugin/test-results/
+console-plugin/playwright-report/
+
+# Claude Code
+.claude/settings.local.json
+/migrate
+test/release/out/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+test/perf/out/
+
+# Python test caches and unpacked console plugin build output
+__pycache__/
+console-plugin/dist-extracted/
