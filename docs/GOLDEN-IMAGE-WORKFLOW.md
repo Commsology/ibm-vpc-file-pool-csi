@@ -199,7 +199,7 @@ The test creates a pool with `goldenImages.enabled=true` and lets the syncer han
 
 Runtime: ~13-14 minutes.
 
-The test handles cleanup automatically (before and after), but if you use `--keep` or the script crashes, see [TESTING.md — Manual Cleanup](TESTING.md#cleanup) for the 8-step teardown procedure and stuck-namespace recovery.
+The test handles cleanup automatically (before and after), but if you use `--keep` or the script crashes, delete the leftovers by hand, in this order. Turn off the golden image syncer first, or it creates the PVCs again. Then delete the VMs, jobs, pods and PVCs in the test namespace. Then delete any SubVolumes that are left (clear their finalizers if they are stuck), and the PersistentVolumes that belong to the test pool. Then delete the test pool (clear its finalizer if it is stuck), its StorageClass and the test namespace. A stuck namespace usually means a finalizer on one of these objects.
 
 ## Troubleshooting
 

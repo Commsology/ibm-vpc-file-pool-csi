@@ -142,39 +142,38 @@ You need Kubernetes 1.28 or later, an IBM Cloud VPC, and `kubectl` and `helm` (v
 26. [Plan File Pool CSI capacity: pools, shares, IOPS and quota](docs/CAPACITY-PLANNING.md)
 27. [Plan VPC Networking for the IBM VPC File Pool CSI Driver](docs/VPC-NETWORKING.md)
 28. [Configure File Pool CSI custom resources: CRD reference](docs/CRD-SPEC.md)
-29. [Deployment Notes: IBM VPC File Pool CSI Driver on ROVS](docs/DEPLOYMENT-NOTES.md)
-30. [Upgrade the IBM VPC File Pool CSI driver between versions](docs/UPGRADE-GUIDE.md)
+29. [Upgrade the IBM VPC File Pool CSI driver between versions](docs/UPGRADE-GUIDE.md)
 
 ### Operate
 
-31. [Operate the File Pool CSI driver: daily checks and runbooks](docs/DAY2-OPERATIONS.md)
-32. [Monitor the File Pool CSI driver: metrics, alerts, dashboard](docs/MONITORING.md)
-33. [Back up and recover File Pool CSI volumes on IBM Cloud](docs/BACKUP-RECOVERY.md)
-34. [Create KubeVirt VM golden images on File Pool CSI pools](docs/GOLDEN-IMAGE-WORKFLOW.md)
-35. [Secure the IBM VPC File Pool CSI driver and report flaws](docs/SECURITY.md)
-36. [Why does my IBM VPC File Pool CSI volume fail?](docs/TROUBLESHOOTING.md)
-37. [Tune File Pool CSI performance: NFS, shares, IOPS and nodes](docs/PERFORMANCE-TUNING.md)
-38. [Known limitations of the File Pool CSI driver](docs/KNOWN-LIMITATIONS.md)
-39. [Get help with the IBM VPC File Pool CSI driver](docs/SUPPORT.md)
+30. [Operate the File Pool CSI driver: daily checks and runbooks](docs/DAY2-OPERATIONS.md)
+31. [Monitor the File Pool CSI driver: metrics, alerts, dashboard](docs/MONITORING.md)
+32. [Back up and recover File Pool CSI volumes on IBM Cloud](docs/BACKUP-RECOVERY.md)
+33. [Create KubeVirt VM golden images on File Pool CSI pools](docs/GOLDEN-IMAGE-WORKFLOW.md)
+34. [Secure the IBM VPC File Pool CSI driver and report flaws](docs/SECURITY.md)
+35. [Why does my IBM VPC File Pool CSI volume fail?](docs/TROUBLESHOOTING.md)
+36. [Tune File Pool CSI performance: NFS, shares, IOPS and nodes](docs/PERFORMANCE-TUNING.md)
+37. [Known limitations of the File Pool CSI driver](docs/KNOWN-LIMITATIONS.md)
+38. [Get help with the IBM VPC File Pool CSI driver](docs/SUPPORT.md)
 
 ### Understand the design
 
-40. [Understand How the IBM VPC File Pool CSI Driver Works](docs/OVERVIEW.md)
-41. [Look Up the Terms Used by the IBM VPC File Pool CSI Driver](docs/CONTEXT.md)
-42. [Review the IBM VPC File Pool CSI Driver Architecture](docs/ARCHITECTURE.md)
-43. [Understand IBM VPC File Pool CSI Data Consistency](docs/CONSISTENCY-MODEL.md)
-44. [Understand VM Disk Formats on File Pool CSI NFS Volumes](docs/VM-DISK-FORMATS.md)
-45. [Implement the CSI gRPC interface in the File Pool CSI driver](docs/CSI-INTERFACE.md)
-46. [Call the IBM VPC API from the File Pool CSI driver](docs/IBM-VPC-API.md)
-47. [Create and manage volume clones with File Pool CSI driver](docs/VOLUME-CLONING.md)
-48. [Take instant VM snapshots with the File Pool CSI driver](docs/VM-INSTANT-SNAPSHOTS.md)
-49. [Plan coordinated volume group snapshots in File Pool CSI](docs/VOLUME-GROUP-SNAPSHOTS.md)
-50. [Replicate File Pool CSI volumes to another region for DR](docs/CROSS-REGION-DR.md)
+39. [Understand How the IBM VPC File Pool CSI Driver Works](docs/OVERVIEW.md)
+40. [Look Up the Terms Used by the IBM VPC File Pool CSI Driver](docs/CONTEXT.md)
+41. [Review the IBM VPC File Pool CSI Driver Architecture](docs/ARCHITECTURE.md)
+42. [Understand IBM VPC File Pool CSI Data Consistency](docs/CONSISTENCY-MODEL.md)
+43. [Understand VM Disk Formats on File Pool CSI NFS Volumes](docs/VM-DISK-FORMATS.md)
+44. [Implement the CSI gRPC interface in the File Pool CSI driver](docs/CSI-INTERFACE.md)
+45. [Call the IBM VPC API from the File Pool CSI driver](docs/IBM-VPC-API.md)
+46. [Create and manage volume clones with File Pool CSI driver](docs/VOLUME-CLONING.md)
+47. [Take instant VM snapshots with the File Pool CSI driver](docs/VM-INSTANT-SNAPSHOTS.md)
+48. [Plan coordinated volume group snapshots in File Pool CSI](docs/VOLUME-GROUP-SNAPSHOTS.md)
+49. [Replicate File Pool CSI volumes to another region for DR](docs/CROSS-REGION-DR.md)
 
 ### Releases and examples
 
-51. [Read the release history of the IBM VPC File Pool CSI driver](CHANGELOG.md)
-52. [Apply File Pool CSI example manifests with kubectl](examples/README.md)
+50. [Read the release history of the IBM VPC File Pool CSI driver](CHANGELOG.md)
+51. [Apply File Pool CSI example manifests with kubectl](examples/README.md)
 
 ## Next steps
 
